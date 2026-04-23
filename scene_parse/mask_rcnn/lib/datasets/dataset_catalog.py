@@ -27,6 +27,7 @@ from core.config import cfg
 
 # Path to data dir
 _DATA_DIR = osp.abspath(osp.join(cfg.ROOT_DIR, '..', '..', 'data', 'raw'))
+_DATA_DIR = osp.abspath("/fs/scratch/PAS0166/CLEVR_DATA/")
 
 # Required dataset entry keys
 IM_DIR = 'image_directory'
@@ -54,6 +55,12 @@ DATASETS = {
     'clevr_original_val': {
         IM_DIR:
             osp.join(_DATA_DIR, 'CLEVR_v1.0/images/val'),
+        ANN_FN:
+            osp.join(_DATA_DIR, 'CLEVR_v1.0/scenes/CLEVR_val_scenes.json'),
+    },
+    'clevr_single_test': {
+        IM_DIR:
+            osp.join('/users/PAS1197/osu10691/ns-vqa/scene_parse/mask_rcnn/check_model'),
         ANN_FN:
             osp.join(_DATA_DIR, 'CLEVR_v1.0/scenes/CLEVR_val_scenes.json'),
     },

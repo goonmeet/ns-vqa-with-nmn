@@ -985,6 +985,7 @@ __C.EXPECTED_RESULTS_EMAIL = ''
 # ------------------------------
 # Data directory
 __C.DATA_DIR = osp.abspath(osp.join(__C.ROOT_DIR, '..', '..', 'data', 'mask_rcnn'))
+__C.DATA_DIR = "/fs/scratch/PAS0166/CLEVR_DATA/"
 
 # [Deprecate]
 __C.POOLING_MODE = 'crop'

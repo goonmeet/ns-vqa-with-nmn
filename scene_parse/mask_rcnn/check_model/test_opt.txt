@@ -1,0 +1,23 @@
+| options
+batch_size: 50
+clevr_mini_ann_path: /fs/scratch/PAS0166/CLEVR_DATA/raw/CLEVR_mini/clevr_mini_objs.json
+clevr_mini_img_dir: /fs/scratch/PAS0166/CLEVR_DATA/raw/CLEVR_mini/images
+clevr_train_ann_path: 
+clevr_train_img_dir: 
+clevr_val_ann_path: /fs/scratch/PAS0166/CLEVR_DATA/kg_resolution/clevr_kg_detection.json
+clevr_val_img_dir: /fs/scratch/PAS0166/CLEVR_DATA/kg_resolution/
+concat_img: 1
+dataset: clevr
+dataset_config_split: 
+gpu_ids: [0]
+learning_rate: 0.002
+load_checkpoint_path: /users/PAS1197/osu10691/ns-vqa/pretrained/attribute_net.pt
+num_workers: 0
+output_path: /fs/scratch/PAS0166/CLEVR_DATA/kg_resolution/clevr_kg_detection/clevr_kg_detection_009924_scenes_parsed_pretrained.json
+run_dir: /users/PAS1197/osu10691/ns-vqa/scene_parse/mask_rcnn/check_model
+save_cnn_output_vector: False
+shuffle_data: 0
+split: val
+split_id: 3500
+use_cat_label: 1
+zero_shot_split: False

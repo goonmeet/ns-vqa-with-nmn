@@ -2,6 +2,7 @@
 # code adopted from https://github.com/facebookresearch/clevr-iep/blob/master/scripts/preprocess_questions.py
 
 import os
+import sys
 import argparse
 import json
 
@@ -11,7 +12,7 @@ import numpy as np
 import utils.programs as program_utils
 import utils.preprocess as preprocess_utils
 import utils.utils as utils
-
+sys.path.append('./')
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--mode', default='prefix',

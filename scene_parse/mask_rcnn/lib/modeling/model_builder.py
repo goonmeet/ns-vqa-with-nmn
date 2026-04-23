@@ -1,7 +1,8 @@
 from functools import wraps
 import importlib
 import logging
-
+import pdb
+import time
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -124,6 +125,7 @@ class Generalized_RCNN(nn.Module):
         self._init_modules()
 
     def _init_modules(self):
+
         if cfg.MODEL.LOAD_IMAGENET_PRETRAINED_WEIGHTS:
             resnet_utils.load_pretrained_imagenet_weights(self)
             # Check if shared weights are equaled

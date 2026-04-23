@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 
-CUDA_PATH=/usr/local/cuda/
+CUDA_PATH=/usr/local/cuda/9.0.176/
+
+export PATH=/usr/local/cuda/9.0.176/bin${PATH:+:${PATH}}
+export CPATH=/usr/local/cuda/9.0.176/include${CPATH:+:${CPATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda/9.0.176/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 
 python setup.py build_ext --inplace
 rm -rf build

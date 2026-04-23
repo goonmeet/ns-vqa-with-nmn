@@ -1,0 +1,57 @@
+# Data
+data/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.mat
+*.json
+
+# Models
+models/
+checkpoints/
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+*.caffemodel
+*.tfmodel*
+
+# Compiled/binary
+*.pyc
+__pycache__/
+*.so
+*.egg
+*.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Cache/temp
+.vector_cache/
+*~
+*.swp
+*.tar.gz
+*.zip
+
+# Experiment outputs
+*/data/*
+*/tfmodel/*
+*/results/*
+*/tb/*
+*/log/*
+*/__obsolete__/*
+*/eval_outputs/*
+
+# Job output files
+*.o[0-9]*
+
+# Images
+*.png

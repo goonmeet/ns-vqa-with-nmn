@@ -26,10 +26,13 @@ import datetime
 import logging
 import numpy as np
 import os
+import pdb
 import yaml
-
+import sys
 import torch
-
+sys.path.append("/users/PAS1197/osu10691/envs/ns-vqa-env/lib/python3.6/site-packages")
+sys.path.append("lib/")
+sys.path.append("../")
 from core.config import cfg
 # from core.rpn_generator import generate_rpn_on_dataset  #TODO: for rpn only case
 # from core.rpn_generator import generate_rpn_on_range
@@ -224,6 +227,7 @@ def test_net(
     """Run inference on all images in a dataset or over an index range of images
     in a dataset using a single GPU.
     """
+
     assert not cfg.MODEL.RPN_ONLY, \
         'Use rpn_generate to generate proposals from RPN-only models'
 

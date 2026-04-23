@@ -37,7 +37,7 @@ import pycocotools.mask as mask_util
 
 from torch.autograd import Variable
 import torch
-
+import pdb
 from core.config import cfg
 from utils.timer import Timer
 import utils.boxes as box_utils
@@ -126,7 +126,6 @@ def im_conv_body_only(model, im, target_scale, target_max_size):
 
 def im_detect_bbox(model, im, target_scale, target_max_size, boxes=None):
     """Prepare the bbox for testing"""
-
     inputs, im_scale = _get_blobs(im, boxes, target_scale, target_max_size)
 
     if cfg.DEDUP_BOXES > 0 and not cfg.MODEL.FASTER_RCNN:

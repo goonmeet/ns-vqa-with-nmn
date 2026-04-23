@@ -23,7 +23,6 @@ def main(args):
     output_dir = os.path.dirname(args.output_path)
     if not os.path.isdir(output_dir):
         os.makedirs(output_dir)
-
     scenes = None
     if args.gt_scene_path is not None:
         if args.dataset == 'clevr':

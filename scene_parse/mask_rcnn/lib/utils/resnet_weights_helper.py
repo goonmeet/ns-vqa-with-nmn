@@ -25,7 +25,8 @@ def load_pretrained_imagenet_weights(model):
             src_blobs = src_blobs['blobs']
         pretrianed_state_dict = src_blobs
     else:
-        weights_file = os.path.join(cfg.DATA_DIR, cfg.RESNETS.IMAGENET_PRETRAINED_WEIGHTS)
+        # weights_file = os.path.join(cfg.DATA_DIR, cfg.RESNETS.IMAGENET_PRETRAINED_WEIGHTS)
+        weights_file = os.path.join("../../", cfg.RESNETS.IMAGENET_PRETRAINED_WEIGHTS)
         pretrianed_state_dict = convert_state_dict(torch.load(weights_file))
 
         # Convert batchnorm weights
